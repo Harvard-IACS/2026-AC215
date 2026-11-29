@@ -30,12 +30,6 @@ Full cloud deployment, scaling, and CI/CD with deploy-on-merge will be addressed
 
 ---
 
-### Template Repository
-
-<span style="color: red">**[ADD LINK]**</span>
-
----
-
 ### Objectives
 
 #### 1. App Design, Setup, and Code Organization
