@@ -307,6 +307,14 @@ Projects created by AC215 students.
 </div>
 
 <div class="project-card">
+  <img src="../assets/projects/Honest-Alpha.jpg" alt="Honest Alpha" class="project-image" loading="lazy">
+  <h3 class="project-title" id="project-honest-alpha">Honest Alpha</h3>
+  <p class="project-description">
+    Honest Alpha tests whether software can curb p-hacking by AI research agents. It locks test plans, logs every test, and checks findings on unseen data so researchers can see how each claimed signal was found.
+  </p>
+</div>
+
+<div class="project-card">
   <img src="../assets/projects/IslandFeature.jpg" alt="IslandFeature" class="project-image" loading="lazy">
   <h3 class="project-title" id="project-islandfeature">IslandFeature</h3>
   <p class="project-description">
@@ -419,6 +427,14 @@ Projects created by AC215 students.
 </div>
 
 <div class="project-card">
+  <img src="../assets/projects/TrustMerge.png" alt="TrustMerge" class="project-image" loading="lazy">
+  <h3 class="project-title" id="project-trustmerge">TrustMerge</h3>
+  <p class="project-description">
+    TrustMerge matches company records from sources that disagree and merges them; a calibrated model then gives every value a confidence. Values are accepted automatically only while errors stay under 5%, and a person reviews the rest with each value's sources shown.
+  </p>
+</div>
+
+<div class="project-card">
   <img src="../assets/projects/Undersigned.jpg" alt="Undersigned" class="project-image" loading="lazy">
   <h3 class="project-title" id="project-undersigned">Undersigned</h3>
   <p class="project-description">
@@ -459,12 +475,10 @@ Projects created by AC215 students.
 {% raw %}
   <li>An AI Co-Agent and Knowledge Base for Sustainable Apparel Sourcing</li>
   <li>Bridgewatch API/SDK Migration and Dependency Repair</li>
-  <li>Can Software Stop an LLM Agent From P-Hacking? Multi-Agent Orchestration with Enforced Process for Alpha Discovery</li>
   <li>Fixture: A Scheduling Assistant You Can Trust to Run on Its Own</li>
   <li>[G/M]aze tracking</li>
   <li>InspectBeforeBuy</li>
   <li>InterviewLens: A Multimodal AI Coach for Behavioral Interview Practice</li>
-  <li>Knowing When to Trust the Merge: Confidence-Aware Reconciliation of Conflicting Company Records</li>
   <li>Paper2Baseline: From ML Papers to Tested Baselines with AI Agents</li>
   <li>SurveyScout: A Coverage-Tracked Literature-Review Harness</li>
   <li>Waypoint: A Verified, Adaptive Course-and-Mentor Roadmap for Harvard Data Science Master's Students</li>
