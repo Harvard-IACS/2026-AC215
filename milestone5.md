@@ -82,7 +82,7 @@ Submit the video in **MP4 format** with a minimum resolution of 720p.
 
 #### 3. Blog Post
 
-- Write a **600–800 word Medium blog post** summarizing your project for a general audience. The post should highlight the problem, solution, technical approach, and impact.
+- Write a **600–800 word blog post** summarizing your project for a general audience. The post should highlight the problem, solution, technical approach, and impact.
 - Include visuals or diagrams where appropriate.
 
 #### 4. Self and Peer Review Forms
