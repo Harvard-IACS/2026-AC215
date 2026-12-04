@@ -106,7 +106,8 @@ Submit the video in **MP4 format** with a minimum resolution of 720p.
 
 ### Evaluation Criteria
 
-- **GitHub Repository (10 points / ~38%):** Technical depth, final code quality, 70% test coverage, ML workflow validation, coding style, and repository structure.
-- **Video Presentation (7 points / ~27%):** Clarity, technical depth, demo quality, and communication of challenges and solutions.
-- **Blog Post (4 points / ~15%):** Writing quality, accessibility for general audience, visuals, and effectiveness in communicating project value.
-- **Showcase (5 points / ~19%):** Live demo functionality, booth presentation, engagement with visitors, and overall clarity of communication.
+- **GitHub Repository (2.4 points / 10%):** Technical depth, final code quality, at least 70% test coverage, ML workflow validation, coding style, and repository structure.
+- **Video Presentation (12 points / 50%):** Clarity, technical depth, demo quality, and communication of challenges and solutions.
+- **Blog Post (7.2 points / 30%):** Writing quality, accessibility for a general audience, visuals, and effectiveness in communicating project value.
+- **Group Flair (1.2 points / 5%):** Creativity, originality, and distinctive presentation of the project.
+- **Peer Evaluation (1.2 points / 5%):** Individual contributions, collaboration, and feedback from teammates.
