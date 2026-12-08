@@ -25,12 +25,6 @@ The final milestone focuses on two key areas:
 
 ---
 
-### Template Repository
-
-<span style="color: red">**[ADD LINK]**</span>
-
----
-
 ### Objectives
 
 #### 1. Kubernetes Deployment
