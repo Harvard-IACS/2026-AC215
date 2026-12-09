@@ -331,7 +331,7 @@ Projects created by AC215 students.
 </div>
 
 <div class="project-card">
-  <img src="../assets/projects/NYC-Landmarks-Preservation-Commission-AI-Agent.png" alt="NYC Landmarks Preservation Commission AI Agent" class="project-image" loading="lazy">
+  <img src="../assets/projects/NYC-Landmarks-Preservation-Commission-AI-Agent.jpg" alt="NYC Landmarks Preservation Commission AI Agent" class="project-image" loading="lazy">
   <h3 class="project-title" id="project-nyc-landmarks-preservation-commission-ai-agent">NYC Landmarks Preservation Commission AI Agent</h3>
   <p class="project-description">
     Enter a New York City property address and describe your proposed work. The app estimates the landmark permit review pathway and shows relevant Landmarks Preservation Commission rules and similar past permits.
