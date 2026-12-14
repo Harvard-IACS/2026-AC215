@@ -315,6 +315,14 @@ Projects created by AC215 students.
 </div>
 
 <div class="project-card">
+  <img src="../assets/projects/InterviewLens.png" alt="InterviewLens" class="project-image" loading="lazy">
+  <h3 class="project-title" id="project-interviewlens">InterviewLens</h3>
+  <p class="project-description">
+    InterviewLens is an interactive practice app for job interviews. Record an answer and get feedback on your content, speaking pace and filler words, and eye contact. Get suggestions for follow-up questions, retry with a small improvement goal, and watch your progress!
+  </p>
+</div>
+
+<div class="project-card">
   <img src="../assets/projects/IslandFeature.jpg" alt="IslandFeature" class="project-image" loading="lazy">
   <h3 class="project-title" id="project-islandfeature">IslandFeature</h3>
   <p class="project-description">
@@ -478,7 +486,6 @@ Projects created by AC215 students.
   <li>Fixture: A Scheduling Assistant You Can Trust to Run on Its Own</li>
   <li>[G/M]aze tracking</li>
   <li>InspectBeforeBuy</li>
-  <li>InterviewLens: A Multimodal AI Coach for Behavioral Interview Practice</li>
   <li>Paper2Baseline: From ML Papers to Tested Baselines with AI Agents</li>
   <li>SurveyScout: A Coverage-Tracked Literature-Review Harness</li>
   <li>Waypoint: A Verified, Adaptive Course-and-Mentor Roadmap for Harvard Data Science Master's Students</li>
