@@ -87,6 +87,8 @@ so change a project through its form response, not here.
 
 Projects created by AC215 students.
 
+Read the teams' blog posts on the [AC215 Student Projects](https://harvard-iacs.github.io/AC215-Projects/) site.
+
 <div class="project-showcase">
 {% raw %}
 
